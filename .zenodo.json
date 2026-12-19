@@ -1,0 +1,20 @@
+{
+  "title": "machdesign: machine design calculations in Python",
+  "description": "Python library for machine design: stress analysis, static failure, fatigue, fracture mechanics, shafts, keys, bolted joints, power screws, welds, springs, rolling and journal bearings, gears, belts, chains, wire rope, clutches, brakes, flywheels and couplings.",
+  "creators": [
+    {
+      "name": "Brakohiapa, Amoako Kofi"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": [
+    "mechanical engineering",
+    "machine design",
+    "fatigue",
+    "stress analysis",
+    "gears",
+    "bearings",
+    "python"
+  ]
+}
