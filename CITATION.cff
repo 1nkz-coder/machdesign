@@ -7,6 +7,8 @@ authors:
     given-names: "Amoako Kofi"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 repository-code: "https://github.com/1nkz-coder/machdesign"
+doi: "10.5281/zenodo.25402956"
+url: "https://1nkz-coder.github.io/machdesign"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-18"

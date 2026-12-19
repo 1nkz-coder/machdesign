@@ -11,6 +11,8 @@ Created and maintained by **Brakohiapa Amoako Kofi** ([@1nkz-coder](https://gith
 [![CI](https://github.com/1nkz-coder/machdesign/actions/workflows/ci.yml/badge.svg)](https://github.com/1nkz-coder/machdesign/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![PyPI](https://img.shields.io/pypi/v/machdesign)](https://pypi.org/project/machdesign/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402956.svg)](https://doi.org/10.5281/zenodo.25402956)
 
 ## Why
 
@@ -132,8 +134,12 @@ design.
 
 ## Citing
 
-If you use `machdesign` in research or teaching, please cite it — see
-[`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
+If you use `machdesign` in research or teaching, please cite it:
+
+> Brakohiapa, A. K. (2026). *machdesign: machine design calculations in Python*
+> (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25402956
+
+See also [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
 
 ## License
 
