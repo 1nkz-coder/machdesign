@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use machdesign in your work, please cite it as below."
+title: "machdesign: machine design calculations in Python"
+type: software
+authors:
+  - family-names: "Brakohiapa"
+    given-names: "Amoako Kofi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/1nkz-coder/machdesign"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - mechanical engineering
+  - machine design
+  - fatigue
+  - stress analysis
